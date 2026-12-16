@@ -1,6 +1,6 @@
 # queues-jobs
 
-Design background jobs and queues that do not lose work. Use when adding async processing, emails, webhooks, retries or scheduled tasks. Covers jobs idempotent; retries with backoff and a dead-letter queue someone actually checks; payloads carry IDs, not stale copies of data; timeouts and concurrency limits per job type. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
+Design background jobs and queues that do not lose work. Use when adding async processing, emails, webhooks, retries or scheduled tasks. Covers jobs idempotent; retries with backoff and a dead-letter queue someone actually checks; payloads carry IDs, not stale copies of data; timeouts and concurrency limits per job type. For anyone doing queues jobs with an AI agent who wants it right first time.
 
 Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
@@ -67,11 +67,11 @@ Read it top to bottom. Each box in queues jobs must leave evidence the next box 
 
 Scenario: you are adding async processing, emails, webhooks, retries or scheduled tasks. A careful run:
 
-1. Jobs idempotent: running twice causes no double charge or double email.. Evidence noted before moving on.
-2. Retries with backoff and a dead-letter queue someone actually checks.. Evidence noted before moving on.
-3. Payloads carry IDs, not stale copies of data.. Evidence noted before moving on.
-4. Timeouts and concurrency limits per job type.. Evidence noted before moving on.
-5. Dashboard: queue depth, failures, oldest job age, alerted.. Evidence noted before moving on.
+1. Jobs idempotent: running twice causes no double charge or double email..
+2. Retries with backoff and a dead-letter queue someone actually checks..
+3. Payloads carry IDs, not stale copies of data..
+4. Timeouts and concurrency limits per job type..
+5. Dashboard: queue depth, failures, oldest job age, alerted..
 
 The output is the queues-jobs result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
@@ -83,11 +83,11 @@ The output is the queues-jobs result plus its evidence trail: checked, changed, 
 
 ## Finish checklist
 
-- [ ] Jobs idempotent
-- [ ] Retries with backoff and a deadletter queu
-- [ ] Payloads carry IDs not stale copies of dat
-- [ ] Timeouts and concurrency limits per job ty
-- [ ] Dashboard
+- [ ] Jobs idempotent: running twice causes no double charge or double email
+- [ ] Retries with backoff and a dead-letter queue someone actually checks
+- [ ] Payloads carry IDs, not stale copies of data
+- [ ] Timeouts and concurrency limits per job type
+- [ ] Dashboard: queue depth, failures, oldest job age, alerted
 - [ ] Result verified against the original request, not against effort spent
 - [ ] Uncertainties and skipped checks named plainly
 - [ ] Next step and owner clear
@@ -102,7 +102,7 @@ Real numbers for this skill, no invented statistics:
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 8. Description length: 534 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 8. Description length: 399 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for queues jobs: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -153,8 +153,8 @@ Report in this order: what was done, evidence checked, what is still uncertain, 
 
 ## Before and after
 
-Before: output looks finished, nobody can prove it, mistakes surface late.
-After queues-jobs: each step leaves evidence, uncertainty is named early, and the result can be checked by someone else in minutes.
+Before: jobs idempotent: running twice causes no double charge or double email skipped, output looks finished, mistakes surface late.
+After queues-jobs: dashboard: queue depth, failures, oldest job age, alerted is evidenced, uncertainty named early, anyone can check it in minutes.
 
 ## Related skills
 
